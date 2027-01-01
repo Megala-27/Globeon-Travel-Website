@@ -6,7 +6,7 @@ A modern and responsive travel website recreated using HTML and CSS, inspired by
 
 Globeon is a travel website designed to showcase beautiful destinations, tour packages, customer reviews, and travel experiences through an attractive and user-friendly interface.
 
-This project was developed to improve my frontend web development skills and practical knowledge of responsive website design.
+This project was developed to strengthen my frontend web development skills and gain practical experience in responsive website design.
 
 ## ✨ Features
 
@@ -34,7 +34,6 @@ This project was developed to improve my frontend web development skills and pra
 - Font Awesome
 - Google Fonts (Manrope)
 
-
 ## 💻 How to Run the Project
 
 1. Clone this repository:
@@ -49,7 +48,7 @@ This project was developed to improve my frontend web development skills and pra
 
 ## 🌐 Live Demo
 
-Coming Soon!
+[View Live Website](https://megala-27.github.io/Globeon-Travel-Website/)
 
 ## 🎯 Learning Outcomes
 
