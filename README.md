@@ -45,7 +45,7 @@ This project was developed to improve my frontend web development skills and pra
 
 2. Open the project folder.
 
-3. Open `Globeon.html` in your browser.
+3. Open `index.html` in your browser.
 
 ## 🌐 Live Demo
 
